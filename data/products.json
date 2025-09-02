@@ -1,0 +1,22 @@
+{
+  "livingroom": [
+    { "id": 1, "name": "Modern Sofa", "image": "/images/livingroom/sofa.jpg" },
+    {
+      "id": 2,
+      "name": "Wooden Coffee Table",
+      "image": "/images/livingroom/table.jpg"
+    }
+  ],
+  "bedroom": [
+    { "id": 3, "name": "King Size Bed", "image": "/images/bedroom/bed.jpg" },
+    { "id": 4, "name": "Wardrobe", "image": "/images/bedroom/wardrobe.jpg" }
+  ],
+  "dining": [
+    { "id": 5, "name": "Dining Set", "image": "/images/dining/dining-set.jpg" },
+    {
+      "id": 6,
+      "name": "Sideboard Cabinet",
+      "image": "/images/dining/sideboard.jpg"
+    }
+  ]
+}
